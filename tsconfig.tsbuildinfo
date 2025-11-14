@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/types.ts","./src/vite-env.d.ts","./src/components/bookitem.test.tsx","./src/components/bookitem.tsx","./src/components/booklist.test.tsx","./src/components/booklist.tsx","./src/components/errorboundary.tsx","./src/test/setup.ts"],"version":"5.9.3"}
